@@ -1,20 +1,3 @@
-- repo: deepin_25
-  subrepo: main
-  srcname: chardet
-  binnames:
-    - python-chardet-doc
-    - python3-chardet
-  visiblename: chardet
-  version: 5.2.0
-  origversion: 5.2.0+dfsg-1
-  status: outdated
-  maintainers:
-    - piotr@debian.org
-    - eriol@debian.org
-    - mark@diveintomark.org
-    - team+python@tracker.debian.org
-  categories:
-    - python
 - repo: apertis_v2023
   subrepo: v2023/development
   srcname: chardet
@@ -190,6 +173,23 @@
   categories:
     - python
 - repo: deepin_23
+  subrepo: main
+  srcname: chardet
+  binnames:
+    - python-chardet-doc
+    - python3-chardet
+  visiblename: chardet
+  version: 5.2.0
+  origversion: 5.2.0+dfsg-1
+  status: outdated
+  maintainers:
+    - piotr@debian.org
+    - eriol@debian.org
+    - mark@diveintomark.org
+    - team+python@tracker.debian.org
+  categories:
+    - python
+- repo: deepin_25
   subrepo: main
   srcname: chardet
   binnames:
@@ -412,23 +412,6 @@
     - eriol@debian.org
     - mark@diveintomark.org
     - team+python@tracker.debian.org
-  categories:
-    - python
-- repo: pureos_amber
-  subrepo: amber/main
-  srcname: chardet
-  binnames:
-    - python-chardet
-    - python3-chardet
-  visiblename: chardet
-  version: 3.0.4
-  origversion: 3.0.4-3
-  status: outdated
-  maintainers:
-    - piotr@debian.org
-    - eriol@debian.org
-    - mark@diveintomark.org
-    - python-modules-team@lists.alioth.debian.org
   categories:
     - python
 - repo: pureos_byzantium
