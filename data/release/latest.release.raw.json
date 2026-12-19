@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 261576,
       "digest": "sha256:73a01beb6abc31897d495d8287afc9a0967e0e6e48e78b256b723ffb6d203876",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-06-25T23:53:27Z",
       "updated_at": "2026-06-25T23:53:28Z",
       "browser_download_url": "https://github.com/ljh-sh/chardet/releases/download/v0.2.0/chardet-aarch64-apple-darwin.tar.xz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 278304,
       "digest": "sha256:8c91b8380d5be733235e42c8bab22731a0906ec31ea93561ef7c4c2ff93ae49a",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-06-25T23:53:27Z",
       "updated_at": "2026-06-25T23:53:28Z",
       "browser_download_url": "https://github.com/ljh-sh/chardet/releases/download/v0.2.0/chardet-aarch64-unknown-linux-gnu.tar.xz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 288416,
       "digest": "sha256:bde9bb20084745259d517ba4a0a173b152374284480ee70fb375795507f894c2",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-06-25T23:53:27Z",
       "updated_at": "2026-06-25T23:53:28Z",
       "browser_download_url": "https://github.com/ljh-sh/chardet/releases/download/v0.2.0/chardet-aarch64-unknown-linux-musl.tar.xz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 284476,
       "digest": "sha256:b4635119c9cc856e9018a58f2cfcc39e7b63ee0b966972491b3b8035de852d19",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-06-25T23:53:27Z",
       "updated_at": "2026-06-25T23:53:28Z",
       "browser_download_url": "https://github.com/ljh-sh/chardet/releases/download/v0.2.0/chardet-x86_64-apple-darwin.tar.xz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 301584,
       "digest": "sha256:b3af0485b561a03c83f042e6cc091da7078bdc19c5db021354abeec7c39606ac",
-      "download_count": 106,
+      "download_count": 108,
       "created_at": "2026-06-25T23:53:27Z",
       "updated_at": "2026-06-25T23:53:28Z",
       "browser_download_url": "https://github.com/ljh-sh/chardet/releases/download/v0.2.0/chardet-x86_64-unknown-linux-gnu.tar.xz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 309136,
       "digest": "sha256:6f81c2e7afd9d03c8844a67ba3a16262b98d77cb07c274d75c073db3f32c8bc3",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-06-25T23:53:27Z",
       "updated_at": "2026-06-25T23:53:28Z",
       "browser_download_url": "https://github.com/ljh-sh/chardet/releases/download/v0.2.0/chardet-x86_64-unknown-linux-musl.tar.xz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 734,
       "digest": "sha256:92c6b24830156b6c33ffdada2a67b516d4e94b0ab447f1d1d7894e7deb912698",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-06-25T23:53:27Z",
       "updated_at": "2026-06-25T23:53:28Z",
       "browser_download_url": "https://github.com/ljh-sh/chardet/releases/download/v0.2.0/SHA256SUMS"
